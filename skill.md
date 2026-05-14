@@ -1,7 +1,7 @@
 ---
 name: feishu-agent-memory
 description: Sync agent memory (rules, configs, code, decisions, conversations) to Feishu wiki knowledge base via lark-cli, creating an exclusive agent memory system. Compatible with Claude Code, Cursor, Trae, and other AI platforms.
-version: 2.0.0
+version: 2.0.0-beta.1
 dependencies:
   - lark-shared
   - lark-wiki
